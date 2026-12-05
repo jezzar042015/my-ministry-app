@@ -1,0 +1,1 @@
+import{Gt as e,Wt as t}from"./index-D75tkmcc.js";var n=`(min-width: 48rem) and (min-height: 37.5rem)`,r=e(!1),i=!1;function a(){if(!i){i=!0;let e=window.matchMedia?.(n);e&&(r.value=e.matches,e.addEventListener(`change`,e=>r.value=e.matches))}return t(r)}export{a as t};

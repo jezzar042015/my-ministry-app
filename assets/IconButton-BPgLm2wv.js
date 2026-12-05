@@ -1,0 +1,1 @@
+import{Ft as e,Nt as t,Ot as n,wt as r}from"./index-D75tkmcc.js";var i=[`aria-label`],a=n({__name:`IconButton`,props:{label:{}},setup(n){return(a,o)=>(t(),r(`button`,{type:`button`,"aria-label":n.label,class:`inline-flex size-11 items-center justify-center rounded-full bg-card text-ink`},[e(a.$slots,`default`)],8,i))}});export{a as t};
